@@ -3446,43 +3446,6 @@ window.addEventListener('resize', () => {
 });
 
 </script>
-<script type ="module">
-  // Import the functions you need from the SDKs you need
-  import { getAuth, createUserWithEmailAndPassword } from "firebase/auth";
-
-const auth = getAuth();
-createUserWithEmailAndPassword(auth, email, password)
-  .then((userCredential) => {
-    // Signed up 
-    const user = userCredential.user;
-    // ...
-  })
-  .catch((error) => {
-    const errorCode = error.code;
-    const errorMessage = error.message;
-    // ..
-  });
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
-  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-analytics.js";
-  // TODO: Add SDKs for Firebase products that you want to use
-  // https://firebase.google.com/docs/web/setup#available-libraries
-
-  // Your web app's Firebase configuration
-  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-  const firebaseConfig = {
-    apiKey: "AIzaSyCi6uTEkVqb4wruX9mxh0DBxVg21DOwiUs",
-    authDomain: "button-test-c1888.firebaseapp.com",
-    projectId: "button-test-c1888",
-    storageBucket: "button-test-c1888.firebasestorage.app",
-    messagingSenderId: "272436283045",
-    appId: "1:272436283045:web:3f6fb8e2a6624d0826ef4c",
-    measurementId: "G-2PGWQF8TVF"
-  };
-
-  // Initialize Firebase
-  const app = initializeApp(firebaseConfig);
-  const analytics = getAnalytics(app);
-</script>
 
 </body>
 </html>
